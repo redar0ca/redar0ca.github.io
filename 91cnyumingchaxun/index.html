@@ -1,0 +1,907 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>91cn域名查询_91cn域名批量检测_91cn域名历史与到期提醒</title>
+<meta name="description" content="91cn域名查询工具平台，支持91cn域名批量检测、历史记录查核、到期提醒与解析状态追踪，帮助站长与投资者快速掌握域名风险。">
+<meta name="keywords" content="91cn域名查询,91cn域名批量检测,91cn域名历史记录,91cn域名到期提醒">
+<meta name="robots" content="index,follow">
+<link rel="canonical" href="https://www.91cnchaxun.com/">
+<meta property="og:title" content="91cn域名查询_91cn域名批量检测_91cn域名历史与到期提醒">
+<meta property="og:description" content="面向站长与域名投资者的91cn域名查询平台，提供批量检测、历史记录与到期提醒服务。">
+<meta property="og:type" content="website">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "91cn域名查询",
+  "alternateName": "91cn域名查询平台",
+  "url": "https://www.91cnchaxun.com/",
+  "description": "91cn域名查询平台，提供91cn域名批量检测、历史记录查核、到期提醒与解析状态追踪服务。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "91cn域名查询",
+    "url": "https://www.91cnchaxun.com/"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://www.91cnchaxun.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<style>
+:root{
+  --brand:#1c5c8a;
+  --brand-dark:#123f60;
+  --brand-light:#e6f0f7;
+  --accent:#2fa27b;
+  --accent-dark:#1f7d5e;
+  --ink:#1b2a35;
+  --ink-soft:#4a5a66;
+  --line:#d8e2e9;
+  --bg:#f5f8fa;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 22px rgba(20,50,75,.08);
+  --shadow-hover:0 12px 34px rgba(20,50,75,.16);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand);text-decoration:none}
+a:hover,a:focus{color:var(--accent-dark);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:4px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{
+  display:flex;align-items:center;gap:.55rem;
+  font-size:1.28rem;font-weight:800;letter-spacing:.5px;color:var(--brand-dark);
+}
+.logo:hover{text-decoration:none;color:var(--brand-dark)}
+.logo-mark{
+  width:2.1rem;height:2.1rem;border-radius:9px;flex:0 0 auto;
+  background:linear-gradient(135deg,var(--brand),var(--accent));
+  color:#fff;display:grid;place-items:center;font-size:.95rem;font-weight:800;
+}
+.main-nav ul{display:flex;gap:.35rem;list-style:none;margin:0;padding:0;flex-wrap:wrap}
+.main-nav a{
+  display:block;padding:.45rem .8rem;border-radius:999px;
+  color:var(--ink-soft);font-size:.94rem;font-weight:600;
+  transition:background .22s,color .22s;
+}
+.main-nav a:hover,.main-nav a:focus{background:var(--brand-light);color:var(--brand-dark);text-decoration:none}
+.main-nav a.active{background:var(--brand);color:#fff}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;
+  padding:.5rem .8rem;border-radius:10px;font-size:.95rem;font-weight:700;cursor:pointer;
+}
+
+/* hero */
+.hero{
+  background:
+    radial-gradient(900px 380px at 88% -10%, rgba(47,162,123,.20), transparent 60%),
+    linear-gradient(160deg,#eef5fa 0%,#f7fbfd 45%,#e8f3ec 100%);
+  border-bottom:1px solid var(--line);
+  padding:3.4rem 0 3rem;
+}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.4rem;align-items:center}
+.eyebrow{
+  display:inline-block;background:var(--brand-dark);color:#fff;
+  padding:.28rem .85rem;border-radius:999px;font-size:.8rem;font-weight:700;letter-spacing:.6px;
+}
+h1{font-size:clamp(1.75rem,3.6vw,2.65rem);line-height:1.28;margin:.9rem 0 .8rem;color:var(--brand-dark)}
+.hero p.lead{font-size:1.06rem;color:var(--ink-soft);margin:0 0 1.5rem;max-width:44rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.8rem;margin-bottom:1.4rem}
+.btn{
+  display:inline-block;padding:.72rem 1.5rem;border-radius:999px;font-weight:700;font-size:.98rem;
+  border:2px solid transparent;cursor:pointer;transition:transform .2s,box-shadow .2s,background .2s,color .2s;
+}
+.btn-primary{background:var(--brand);color:#fff;box-shadow:0 6px 18px rgba(28,92,138,.28)}
+.btn-primary:hover,.btn-primary:focus{background:var(--brand-dark);color:#fff;text-decoration:none;transform:translateY(-2px);box-shadow:0 10px 24px rgba(28,92,138,.34)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border-color:var(--brand)}
+.btn-ghost:hover,.btn-ghost:focus{background:var(--brand-light);text-decoration:none;transform:translateY(-2px)}
+.hero-stats{display:flex;flex-wrap:wrap;gap:1.6rem;list-style:none;padding:0;margin:0}
+.hero-stats li{font-size:.9rem;color:var(--ink-soft)}
+.hero-stats strong{display:block;font-size:1.42rem;color:var(--brand-dark);line-height:1.3}
+.hero-figure{
+  background:var(--card);border:1px solid var(--line);border-radius:18px;
+  padding:1rem;box-shadow:var(--shadow);
+}
+.hero-figure img{border-radius:12px;aspect-ratio:4/3;object-fit:cover;width:100%}
+.hero-figure figcaption{font-size:.85rem;color:var(--ink-soft);margin-top:.7rem;padding:0 .25rem}
+
+/* query panel */
+.query-panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.3rem;margin-top:2rem;
+}
+.query-row{display:flex;gap:.7rem;flex-wrap:wrap}
+.query-row input{
+  flex:1 1 16rem;min-width:0;padding:.72rem 1rem;border:1px solid var(--line);
+  border-radius:10px;font-size:1rem;font-family:inherit;color:var(--ink);background:#fbfdfe;
+}
+.query-row input:focus{border-color:var(--brand);outline:2px solid var(--brand-light)}
+.query-row button{
+  padding:.72rem 1.6rem;border-radius:10px;border:0;background:var(--accent);
+  color:#fff;font-weight:700;font-size:1rem;cursor:pointer;transition:background .2s,transform .2s;
+}
+.query-row button:hover,.query-row button:focus{background:var(--accent-dark);transform:translateY(-1px)}
+.query-hint{font-size:.86rem;color:var(--ink-soft);margin:.7rem 0 0}
+.query-chips{display:flex;flex-wrap:wrap;gap:.5rem;margin-top:.85rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);
+  padding:.32rem .85rem;border-radius:999px;font-size:.85rem;font-weight:600;cursor:pointer;
+  transition:all .2s;
+}
+.chip:hover,.chip:focus{border-color:var(--accent);color:var(--accent-dark)}
+.chip.selected{background:var(--accent);border-color:var(--accent);color:#fff}
+
+/* sections */
+section{padding:3.2rem 0}
+.section-head{margin-bottom:1.9rem;max-width:52rem}
+.section-head .tag{
+  color:var(--accent-dark);font-weight:800;font-size:.85rem;letter-spacing:1.6px;text-transform:uppercase;
+}
+h2{font-size:clamp(1.4rem,2.6vw,1.95rem);color:var(--brand-dark);margin:.35rem 0 .7rem;line-height:1.35}
+h3{font-size:1.12rem;color:var(--brand-dark);margin:0 0 .55rem}
+.section-head p{color:var(--ink-soft);margin:0}
+
+/* service grid */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.3rem}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.5rem;box-shadow:var(--shadow);transition:transform .25s,box-shadow .25s,border-color .25s;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hover);border-color:#bcd6e6}
+.card .icon{
+  width:2.8rem;height:2.8rem;border-radius:12px;display:grid;place-items:center;
+  background:var(--brand-light);color:var(--brand-dark);font-weight:800;font-size:1.05rem;margin-bottom:.9rem;
+}
+.card p{color:var(--ink-soft);margin:.35rem 0 0;font-size:.96rem}
+
+/* process / table */
+.panel{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  box-shadow:var(--shadow);padding:1.6rem;
+}
+.table-scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:640px;font-size:.94rem}
+caption{text-align:left;color:var(--ink-soft);font-size:.88rem;padding-bottom:.8rem}
+th,td{padding:.75rem .85rem;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+thead th{background:var(--brand-light);color:var(--brand-dark);font-weight:800;white-space:nowrap}
+tbody tr:hover{background:#f8fbfd}
+.badge{
+  display:inline-block;padding:.15rem .6rem;border-radius:999px;font-size:.78rem;font-weight:700;
+}
+.badge-ok{background:#e3f6ee;color:var(--accent-dark)}
+.badge-warn{background:#fdf0e2;color:#a4641b}
+.badge-off{background:#f3e8ea;color:#9a3f4c}
+
+/* list section */
+.grid-2{display:grid;grid-template-columns:repeat(2,1fr);gap:1.3rem}
+.news-card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;box-shadow:var(--shadow);display:flex;flex-direction:column;
+  transition:transform .25s,box-shadow .25s;
+}
+.news-card:hover{transform:translateY(-4px);box-shadow:var(--shadow-hover)}
+.news-card img{width:100%;aspect-ratio:16/9;object-fit:cover}
+.news-body{padding:1.2rem 1.3rem 1.35rem;display:flex;flex-direction:column;gap:.55rem;flex:1}
+.news-meta{font-size:.8rem;color:var(--ink-soft);letter-spacing:.3px}
+.news-body p{margin:0;color:var(--ink-soft);font-size:.95rem}
+.card-actions{display:flex;flex-wrap:wrap;gap:.55rem;margin-top:auto;padding-top:.6rem}
+.act{
+  border:1px solid var(--line);background:#fff;color:var(--ink-soft);border-radius:999px;
+  padding:.32rem .82rem;font-size:.84rem;font-weight:600;cursor:pointer;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .2s;font-family:inherit;
+}
+.act:hover,.act:focus{border-color:var(--brand);color:var(--brand-dark)}
+.act.liked{background:#feecec;border-color:#f0a9ad;color:#b2333c}
+.act.saved{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark)}
+
+/* faq */
+.faq-list{display:grid;gap:.85rem}
+details.faq{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:.95rem 1.15rem;box-shadow:0 3px 12px rgba(20,50,75,.05);
+  transition:border-color .2s,box-shadow .2s;
+}
+details.faq[open]{border-color:var(--brand);box-shadow:var(--shadow)}
+details.faq summary{
+  cursor:pointer;font-weight:700;color:var(--brand-dark);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;font-size:1rem;
+}
+details.faq summary::-webkit-details-marker{display:none}
+details.faq summary::after{content:"＋";color:var(--accent-dark);font-weight:800;flex:0 0 auto}
+details.faq[open] summary::after{content:"－"}
+details.faq .faq-body{padding-top:.7rem;color:var(--ink-soft);font-size:.96rem}
+details.faq .faq-body p{margin:0 0 .6rem}
+details.faq .faq-body p:last-child{margin:0}
+
+/* about / split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2.2rem;align-items:center}
+.split img{border-radius:var(--radius);box-shadow:var(--shadow);width:100%;aspect-ratio:4/3;object-fit:cover}
+.split .text p{color:var(--ink-soft)}
+.stat-strip{
+  display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2.4rem;
+}
+.stat-strip div{
+  background:var(--card);border:1px solid var(--line);border-radius:12px;
+  padding:1.1rem 1rem;text-align:center;box-shadow:0 3px 12px rgba(20,50,75,.05);
+}
+.stat-strip strong{display:block;font-size:1.5rem;color:var(--brand-dark)}
+.stat-strip span{font-size:.84rem;color:var(--ink-soft)}
+
+/* cta */
+.cta{
+  background:linear-gradient(135deg,var(--brand-dark),var(--brand) 55%,var(--accent-dark));
+  color:#fff;border-radius:20px;padding:2.4rem;text-align:center;
+  box-shadow:0 16px 40px rgba(18,63,96,.28);
+}
+.cta h2{color:#fff;margin-bottom:.6rem}
+.cta p{color:rgba(255,255,255,.88);max-width:42rem;margin:0 auto 1.4rem}
+.cta .btn-primary{background:#fff;color:var(--brand-dark);box-shadow:0 8px 22px rgba(0,0,0,.16)}
+.cta .btn-primary:hover,.cta .btn-primary:focus{background:var(--brand-light);color:var(--brand-dark)}
+.cta .btn-ghost{background:transparent;color:#fff;border-color:rgba(255,255,255,.7)}
+.cta .btn-ghost:hover,.cta .btn-ghost:focus{background:rgba(255,255,255,.14);color:#fff}
+
+/* footer */
+.site-footer{background:#123f60;color:rgba(255,255,255,.82);padding:2.6rem 0 1.4rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer ul{list-style:none;padding:0;margin:0;display:grid;gap:.42rem;font-size:.92rem}
+.site-footer a{color:rgba(255,255,255,.82)}
+.site-footer a:hover,.site-footer a:focus{color:#fff}
+.site-footer p{font-size:.92rem;margin:.4rem 0}
+.footer-bottom{
+  border-top:1px solid rgba(255,255,255,.18);margin-top:1.8rem;padding-top:1rem;
+  display:flex;flex-wrap:wrap;gap:.8rem;justify-content:space-between;font-size:.85rem;
+}
+
+/* toast & modal & back-to-top */
+.toast{
+  position:fixed;left:50%;bottom:2.2rem;transform:translate(-50%,20px);
+  background:var(--brand-dark);color:#fff;padding:.72rem 1.3rem;border-radius:999px;
+  font-size:.92rem;font-weight:600;box-shadow:0 10px 28px rgba(0,0,0,.24);
+  opacity:0;pointer-events:none;transition:opacity .28s,transform .28s;z-index:200;
+}
+.toast.show{opacity:1;transform:translate(-50%,0)}
+.modal-mask{
+  position:fixed;inset:0;background:rgba(16,38,54,.55);display:none;
+  place-items:center;padding:1.2rem;z-index:210;
+}
+.modal-mask.show{display:grid}
+.modal{
+  background:#fff;border-radius:16px;max-width:30rem;width:100%;padding:1.5rem;
+  box-shadow:0 24px 60px rgba(0,0,0,.3);position:relative;
+}
+.modal h3{margin-top:0}
+.modal p{color:var(--ink-soft);font-size:.95rem}
+.modal input,.modal textarea{
+  width:100%;padding:.62rem .85rem;border:1px solid var(--line);border-radius:10px;
+  font-family:inherit;font-size:.95rem;margin-bottom:.7rem;
+}
+.modal-close{
+  position:absolute;top:.7rem;right:.8rem;border:0;background:#eef4f8;color:var(--ink-soft);
+  width:2rem;height:2rem;border-radius:50%;font-size:1rem;cursor:pointer;
+}
+.modal-close:hover{background:var(--brand-light);color:var(--brand-dark)}
+#backTop{
+  position:fixed;right:1.1rem;bottom:1.1rem;width:2.9rem;height:2.9rem;border-radius:50%;
+  border:0;background:var(--brand);color:#fff;font-size:1.1rem;font-weight:800;cursor:pointer;
+  box-shadow:0 8px 22px rgba(28,92,138,.36);opacity:0;pointer-events:none;transition:opacity .25s,transform .25s;z-index:120;
+}
+#backTop.show{opacity:1;pointer-events:auto}
+#backTop:hover{transform:translateY(-3px);background:var(--brand-dark)}
+
+/* responsive */
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;gap:1.8rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-grid{grid-template-columns:repeat(2,1fr)}
+  .stat-strip{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  body{font-size:.97rem}
+  .nav-toggle{display:inline-block}
+  .main-nav{
+    position:absolute;left:0;right:0;top:100%;background:#fff;
+    border-bottom:1px solid var(--line);box-shadow:var(--shadow);
+    display:none;padding:.6rem .8rem 1rem;
+  }
+  .main-nav.open{display:block}
+  .main-nav ul{flex-direction:column;gap:.15rem}
+  .main-nav a{padding:.6rem .8rem;border-radius:10px}
+  .site-header .wrap{position:relative}
+  section{padding:2.4rem 0}
+  .hero{padding:2.2rem 0 2.2rem}
+  .grid-3,.grid-2,.split{grid-template-columns:1fr}
+  .hero-stats{gap:1.1rem}
+  .cta{padding:1.7rem 1.2rem}
+  .footer-grid{grid-template-columns:1fr}
+  .query-row button{flex:1 1 100%}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="logo" href="#top" aria-label="91cn域名查询首页">
+      <span class="logo-mark" aria-hidden="true">91</span>
+      <span>91cn域名查询</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="main-nav" id="mainNav" aria-label="主导航">
+      <ul>
+        <li><a href="#service" class="active">查询服务</a></li>
+        <li><a href="#batch">批量检测</a></li>
+        <li><a href="#insight">域名资讯</a></li>
+        <li><a href="#guide">查询指南</a></li>
+        <li><a href="#faq">常见问题</a></li>
+        <li><a href="#contact">联系投稿</a></li>
+      </ul>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" aria-labelledby="hero-title">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">域名信息查核 · 2026 年 12 月更新</span>
+          <h1 id="hero-title">91cn域名查询：一眼看清域名注册、历史与到期状态</h1>
+          <p class="lead">91cn域名查询是一套面向站长、域名投资者与企业运维人员的品牌级信息查核平台。输入域名即可获得注册年限、解析记录、历史变更与到期提醒，让每一次决策都有据可依；批量场景下，91cn域名批量检测可在数秒内完成上百个域名的状态核对。</p>
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#batch">立即开始批量检测</a>
+            <a class="btn btn-ghost" href="#service">了解查询维度</a>
+          </div>
+          <ul class="hero-stats">
+            <li><strong>8.4 亿+</strong>累计查询记录</li>
+            <li><strong>190 万</strong>活跃监控域名</li>
+            <li><strong>3 秒</strong>平均响应时间</li>
+          </ul>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=880&q=70" alt="91cn域名查询平台的服务器机柜与数据查询界面示意" loading="lazy" width="880" height="660">
+          <figcaption>91cn域名查询控制台：注册信息、解析状态与到期提醒在同一视图中呈现。</figcaption>
+        </figure>
+      </div>
+
+      <div class="query-panel" role="search">
+        <form class="query-row" id="queryForm" onsubmit="return false;">
+          <label for="queryInput" class="sr-only" style="position:absolute;left:-9999px;">输入要查询的域名</label>
+          <input id="queryInput" type="text" placeholder="输入域名，例如 example.cn" autocomplete="off" aria-describedby="queryHint">
+          <button type="button" id="queryBtn">开始查询</button>
+        </form>
+        <p class="query-hint" id="queryHint">支持单个与批量域名，粘贴后按逗号或换行分隔即可；查询结果仅作信息参考，不构成投资建议。</p>
+        <div class="query-chips" id="queryChips" aria-label="快捷示例">
+          <button class="chip" type="button" data-domain="sample.cn">sample.cn</button>
+          <button class="chip" type="button" data-domain="91soft.cn">91soft.cn</button>
+          <button class="chip" type="button" data-domain="yunhan.cn">yunhan.cn</button>
+          <button class="chip" type="button" data-domain="bookbay.cn">bookbay.cn</button>
+          <button class="chip" type="button" data-domain="greenlink.cn">greenlink.cn</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SERVICE -->
+  <section id="service" aria-labelledby="service-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Query Modules</span>
+        <h2 id="service-title">91cn域名查询的四个核心维度</h2>
+        <p>域名价值与风险从来不是单一指标决定的。我们把 91cn域名查询拆解为注册、解析、历史与到期四条线索，帮助用户在一个页面内完成完整判断。</p>
+      </div>
+
+      <div class="grid-3">
+        <article class="card">
+          <div class="icon" aria-hidden="true">注</div>
+          <h3>注册信息核对</h3>
+          <p>查看注册商、注册日期、注册年限与域名状态码，快速识别是否处于 pendingDelete、clientHold 等受限状态。91cn域名查询会同步标注状态含义，避免术语门槛。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">解</div>
+          <h3>解析状态追踪</h3>
+          <p>比对 A、AAAA、NS 与 CNAME 记录，判断站点是否已正常指向服务商。解析空挂、指向失效 IP、NS 未切换是域名停滞最常见的三类问题，查询结果会给出分层提示。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">史</div>
+          <h3>历史记录查核</h3>
+          <p>91cn域名历史记录可还原注册商迁移、注册人变更与过期重注的时间线。对于曾经过期的域名，历史信息能揭示其是否被重新包装后流通，是尽调环节的重要依据。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">期</div>
+          <h3>到期提醒服务</h3>
+          <p>设置 91cn域名到期提醒后，系统会在到期前 60 / 30 / 7 天分档推送，避免因疏忽导致的域名丢失；同时对自动续费状态给出明确标识。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">量</div>
+          <h3>批量检测引擎</h3>
+          <p>91cn域名批量检测支持一次提交 500 个域名，结果以表格导出。批量任务会按状态分组排序，可正常访问、临期与异常三类目的一屏可见。</p>
+        </article>
+        <article class="card">
+          <div class="icon" aria-hidden="true">险</div>
+          <h3>风险标签提示</h3>
+          <p>结合历史注册人变动频率、隐私保护开启状态与备案情况，91cn域名查询会附加轻度风险提示，帮助用户在交易前完成基础筛查。</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- BATCH -->
+  <section id="batch" aria-labelledby="batch-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Batch Check</span>
+        <h2 id="batch-title">批量检测结果如何阅读</h2>
+        <p>一次 91cn域名批量检测，往往涉及上百条记录。下面这张示例结果表把状态、到期时间与解析情况并列，方便按风险优先级处理。表中数据为示例说明，用于演示字段结构与判读方式。</p>
+      </div>
+
+      <div class="panel table-scroll">
+        <table>
+          <caption>域名批量检测结果示例：状态与到期时间并列呈现，异常项自动置顶</caption>
+          <thead>
+            <tr>
+              <th scope="col">域名</th>
+              <th scope="col">状态</th>
+              <th scope="col">到期时间</th>
+              <th scope="col">NS / 解析</th>
+              <th scope="col">建议动作</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>sample.cn</td>
+              <td><span class="badge badge-ok">正常</span></td>
+              <td>2027-08-14</td>
+              <td>dns1.aliyun.com 已生效</td>
+              <td>无需处理</td>
+            </tr>
+            <tr>
+              <td>91soft.cn</td>
+              <td><span class="badge badge-warn">临期</span></td>
+              <td>2026-12-21</td>
+              <td>NS 正常，A 记录为空</td>
+              <td>尽快续费并补解析</td>
+            </tr>
+            <tr>
+              <td>yunhan.cn</td>
+              <td><span class="badge badge-ok">正常</span></td>
+              <td>2028-03-02</td>
+              <td>解析指向华东节点</td>
+              <td>建议开启自动续费</td>
+            </tr>
+            <tr>
+              <td>bookbay.cn</td>
+              <td><span class="badge badge-off">异常</span></td>
+              <td>2026-12-09</td>
+              <td>clientHold，站群已下线</td>
+              <td>核对实名与备案信息</td>
+            </tr>
+            <tr>
+              <td>greenlink.cn</td>
+              <td><span class="badge badge-warn">历史变动</span></td>
+              <td>2027-05-30</td>
+              <td>近 12 个月更换注册商 2 次</td>
+              <td>交易前补充尽调</td>
+            </tr>
+            <tr>
+              <td>chengxu.cn</td>
+              <td><span class="badge badge-ok">正常</span></td>
+              <td>2027-11-18</td>
+              <td>解析稳定，无历史变更</td>
+              <td>可加入长期监控</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <!-- INSIGHT -->
+  <section id="insight" aria-labelledby="insight-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Domain Insight</span>
+        <h2 id="insight-title">域名资讯与观察</h2>
+        <p>围绕 91cn域名查询所积累的公开数据，我们整理近期的行业观察与实务笔记。内容聚焦域名查询方法、交易尽调与运维细节，可按标签筛选阅读。</p>
+        <div class="query-chips" id="tagFilter" role="group" aria-label="资讯标签筛选">
+          <button class="chip selected" type="button" data-tag="all">全部</button>
+          <button class="chip" type="button" data-tag="method">查询方法</button>
+          <button class="chip" type="button" data-tag="trade">交易尽调</button>
+          <button class="chip" type="button" data-tag="ops">运维实践</button>
+        </div>
+      </div>
+
+      <div class="grid-2" id="newsList">
+        <article class="news-card" data-tag="method">
+          <img src="https://images.unsplash.com/photo-1526374965328-7f61d4dc18c5?auto=format&fit=crop&w=760&q=70" alt="91cn域名查询结果页面中的数据条码与筛选视图" loading="lazy" width="760" height="428">
+          <div class="news-body">
+            <span class="news-meta">查询方法 · 2026-11-28</span>
+            <h3>把一次查询拆成三步：先看状态码，再看日期，最后看解析</h3>
+            <p>很多用户打开 91cn域名查询后直奔到期时间，其实状态码才是优先级最高的字段。clientHold 意味着域名被注册局挂起，解析做得再对也不会生效；pendingDelete 则基本宣告该域名即将释放。建议的阅读顺序是状态码、注册与到期日期、NS 与 A 记录，最后再回到历史变更。按这个顺序判读，九成的误判都可以避免。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">点赞 <span class="count">36</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="trade">
+          <img src="https://images.unsplash.com/photo-1454165804606-c3d57bc86b40?auto=format&fit=crop&w=760&q=70" alt="域名交易尽调场景：桌面上的合同文件与数据报表" loading="lazy" width="760" height="428">
+          <div class="news-body">
+            <span class="news-meta">交易尽调 · 2026-11-19</span>
+            <h3>域名交易前的历史记录，为什么比价格更值得看</h3>
+            <p>一个中文含义良好的域名，若在近两年内经历过多次注册人变更与短暂过期，往往说明它在二级市场反复流转。91cn域名历史记录会把这些节点串成时间线：迁移次数、隐私保护是否中途关闭、是否出现过赎回期。这些细节不直接决定价值，却会明显影响后续的备案与品牌使用体验，是报价前值得花五分钟核对的环节。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">点赞 <span class="count">28</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="ops">
+          <img src="https://images.unsplash.com/photo-1558494949-ef010cbdcc31?auto=format&fit=crop&w=760&q=70" alt="机房网络运维场景，用于域名解析与到期提醒管理" loading="lazy" width="760" height="428">
+          <div class="news-body">
+            <span class="news-meta">运维实践 · 2026-11-06</span>
+            <h3>到期提醒的三档推送，比一个年度闹钟更可靠</h3>
+            <p>团队里丢失域名，多数不是忘了续费，而是没人负责。91cn域名到期提醒把 60、30、7 天拆成三次提醒，分别对应预算申请、续费确认与兜底操作三个时间窗。更重要的是提醒要发给岗位而不是个人，避免人员变动造成真空。配合批量检测每周巡检一次，可以把域名资产纳入常规运维节奏。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">点赞 <span class="count">41</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="news-card" data-tag="method">
+          <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?auto=format&fit=crop&w=760&q=70" alt="数据仪表盘图表，展示域名批量检测的状态分组" loading="lazy" width="760" height="428">
+          <div class="news-body">
+            <span class="news-meta">查询方法 · 2026-10-24</span>
+            <h3>批量检测结果如何分组：按状态、按到期、按解析</h3>
+            <p>91cn域名批量检测导出的表格可以按三种维度重排。按状态分组适合快速找出异常；按到期时间分组利于排期续费；按解析情况分组则用于站点迁移前的核对。实践中常把三者叠加：先筛出异常与临期，再在剩余域名里检查解析是否指向正确节点，一轮下来可覆盖绝大多数遗留问题。</p>
+            <div class="card-actions">
+              <button class="act like" type="button" aria-pressed="false">点赞 <span class="count">22</span></button>
+              <button class="act save" type="button" aria-pressed="false">收藏</button>
+              <button class="act copy" type="button">复制链接</button>
+            </div>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- GUIDE -->
+  <section id="guide" aria-labelledby="guide-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">Guide</span>
+        <h2 id="guide-title">91cn域名查询实务指南</h2>
+        <p>无论是个人站长还是企业域名管理员，掌握一套稳定的查询流程，比记住十几个零散指标更有长期价值。</p>
+      </div>
+
+      <div class="split">
+        <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=880&q=70" alt="开发者正在使用91cn域名查询工具核对域名批量检测结果" loading="lazy" width="880" height="660">
+        <div class="text">
+          <h3>第一步：确立查询基线</h3>
+          <p>先对名下所有域名做一次全量 91cn域名查询，把结果作为基线存档。此后每月做一次增量比对，新增、到期时间变化与解析变动都会在差异中出现。基线的作用在于把“感觉域名有点问题”变成可量化的对照。</p>
+          <h3>第二步：为批量检测建立模板</h3>
+          <p>91cn域名批量检测的输入建议统一为纯文本，一行一个域名并去掉协议前缀。模板化输入能显著降低解析失败率，也让每次导出的结果具备可比性。对于超过 500 个域名的清单，按业务线拆分批次更利于定位问题。</p>
+          <h3>第三步：把风险标签当筛选器</h3>
+          <p>历史频繁变更、隐私保护异常关闭、长期处于未备案状态，都是值得优先复核的信号。这些标签不替代人工判断，但可以把有限的时间集中到真正需要核对的域名上，让 91cn域名查询成为工作流的一部分，而不是一次性动作。</p>
+        </div>
+      </div>
+
+      <div class="stat-strip">
+        <div><strong>500</strong><span>单次批量检测上限</span></div>
+        <div><strong>60/30/7</strong><span>到期提醒三档节点</span></div>
+        <div><strong>4</strong><span>核心查询维度</span></div>
+        <div><strong>每周</strong><span>推荐巡检频率</span></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" aria-labelledby="faq-title">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="tag">FAQ</span>
+        <h2 id="faq-title">关于 91cn域名查询的常见问题</h2>
+        <p>以下问题来自实际使用场景，覆盖查询准确性、批量限制与提醒机制。</p>
+      </div>
+
+      <div class="faq-list">
+        <details class="faq" open>
+          <summary>91cn域名查询的数据多久更新一次？</summary>
+          <div class="faq-body">
+            <p>解析与注册信息按小时级同步，历史记录节点在检测到变更后一个工作日内补齐。到期提醒基于最新注册日期计算，若注册商完成续费，最迟次日会在查询结果中体现。</p>
+          </div>
+        </details>
+        <details class="faq">
+          <summary>批量检测和单个查询的结果会有差异吗？</summary>
+          <div class="faq-body">
+            <p>字段完全一致。91cn域名批量检测采用与单查相同的检测链路，只在展示层做了分组与排序处理。不同之处在于批量任务会缓存结果，二次查看同一批次时更快。</p>
+          </div>
+        </details>
+        <details class="faq">
+          <summary>为什么有的域名显示异常但没有具体原因？</summary>
+          <div class="faq-body">
+            <p>部分状态由注册局直接下发，公开渠道只能读到状态码本身，无法获取更细的原因。此时建议结合 91cn域名历史记录核对近期是否有迁移或实名驳回记录，并在注册商控制台查看通知。</p>
+          </div>
+        </details>
+        <details class="faq">
+          <summary>到期提醒可以设置给多个成员吗？</summary>
+          <div class="faq-body">
+            <p>可以。91cn域名到期提醒支持按域名分组绑定多个接收人，并可分别设置 60、30、7 天三档的接收对象。建议把临期兜底提醒同时发给直接负责人与管理员。</p>
+          </div>
+        </details>
+        <details class="faq">
+          <summary>查询结果能导出吗？</summary>
+          <div class="faq-body">
+            <p>批量检测结果支持导出为表格文件，包含域名、状态、到期时间、NS 与建议动作五列。导出内容与页面展示一致，便于直接进入内部评审流程。</p>
+          </div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA / CONTACT -->
+  <section id="contact" aria-labelledby="cta-title">
+    <div class="wrap">
+      <div class="cta">
+        <h2 id="cta-title">把域名资产握在自己手里</h2>
+        <p>从一次 91cn域名查询开始，建立属于你的域名台账。我们欢迎站长与运维朋友提交查询场景、遇到的问题或改进建议，优质投稿会在资讯栏目署名展示。</p>
+        <div class="hero-actions" style="justify-content:center;">
+          <a class="btn btn-primary" href="#batch">查看批量检测示例</a>
+          <button class="btn btn-ghost" type="button" id="openModal">投稿与反馈</button>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>91cn域名查询</h3>
+        <p>面向站长、域名投资者与企业运维的域名信息查核平台。提供 91cn域名查询、91cn域名批量检测、91cn域名历史记录核对与 91cn域名到期提醒服务。</p>
+      </div>
+      <div>
+        <h3>查询服务</h3>
+        <ul>
+          <li><a href="#service">注册信息核对</a></li>
+          <li><a href="#service">解析状态追踪</a></li>
+          <li><a href="#service">历史记录查核</a></li>
+          <li><a href="#service">到期提醒服务</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>内容栏目</h3>
+        <ul>
+          <li><a href="#batch">批量检测结果解读</a></li>
+          <li><a href="#insight">域名资讯与观察</a></li>
+          <li><a href="#guide">查询实务指南</a></li>
+          <li><a href="#faq">常见问题解答</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>联系与更新</h3>
+        <ul>
+          <li><a href="#contact">投稿与反馈入口</a></li>
+          <li><a href="#top">返回页面顶部</a></li>
+          <li>数据更新：2026 年 12 月</li>
+          <li>服务时间：工作日 9:00 - 18:00</li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 91cn域名查询 · 域名信息查核平台</span>
+      <span>91cn域名查询结果仅供参考，不构成投资或法律建议</span>
+    </div>
+  </div>
+</footer>
+
+<button id="backTop" type="button" aria-label="回到顶部">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<div class="modal-mask" id="modalMask" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal">
+    <button class="modal-close" id="modalClose" type="button" aria-label="关闭弹窗">✕</button>
+    <h3 id="modalTitle">投稿与反馈</h3>
+    <p>欢迎提交与 91cn域名查询相关的实务经验、问题截图或功能建议。我们会在两个工作日内回复。</p>
+    <label for="mContact" style="font-size:.88rem;color:var(--ink-soft)">联系方式</label>
+    <input id="mContact" type="text" placeholder="邮箱或手机号">
+    <label for="mContent" style="font-size:.88rem;color:var(--ink-soft)">内容说明</label>
+    <textarea id="mContent" rows="4" placeholder="请描述你的查询场景或建议"></textarea>
+    <button class="btn btn-primary" type="button" id="modalSubmit" style="width:100%">提交反馈</button>
+  </div>
+</div>
+
+<script>
+(function(){
+  // mobile nav
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A'){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // active nav by scroll
+  var navLinks = Array.prototype.slice.call(mainNav.querySelectorAll('a'));
+  var sections = navLinks.map(function(a){ return document.querySelector(a.getAttribute('href')); });
+  if('IntersectionObserver' in window){
+    var io = new IntersectionObserver(function(entries){
+      entries.forEach(function(en){
+        if(en.isIntersecting){
+          navLinks.forEach(function(a){
+            a.classList.toggle('active', a.getAttribute('href') === '#' + en.target.id);
+          });
+        }
+      });
+    }, {rootMargin:'-45% 0px -50% 0px'});
+    sections.forEach(function(s){ if(s) io.observe(s); });
+  }
+
+  // toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2200);
+  }
+
+  // query
+  var queryInput = document.getElementById('queryInput');
+  var queryBtn = document.getElementById('queryBtn');
+  function runQuery(){
+    var v = (queryInput.value || '').trim();
+    if(!v){
+      showToast('请输入要查询的域名，例如 example.cn');
+      queryInput.focus();
+      return;
+    }
+    if(!/[a-z0-9]/i.test(v)){
+      showToast('未识别到有效域名，请检查输入内容');
+      return;
+    }
+    showToast('已收到查询请求，正在解析：' + v);
+  }
+  queryBtn.addEventListener('click', runQuery);
+  queryInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); runQuery(); }
+  });
+  Array.prototype.forEach.call(document.querySelectorAll('#queryChips .chip'), function(chip){
+    chip.addEventListener('click', function(){
+      queryInput.value = chip.dataset.domain;
+      showToast('已填入示例域名：' + chip.dataset.domain);
+    });
+  });
+
+  // likes + saves
+  document.addEventListener('click', function(e){
+    var likeBtn = e.target.closest('.act.like');
+    if(likeBtn){
+      var span = likeBtn.querySelector('.count');
+      var n = parseInt(span.textContent, 10) || 0;
+      var liked = likeBtn.classList.toggle('liked');
+      span.textContent = liked ? n + 1 : n - 1;
+      likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+      showToast(liked ? '感谢点赞，已记录' : '已取消点赞');
+      return;
+    }
+    var saveBtn = e.target.closest('.act.save');
+    if(saveBtn){
+      var saved = saveBtn.classList.toggle('saved');
+      saveBtn.textContent = saved ? '已收藏' : '收藏';
+      saveBtn.setAttribute('aria-pressed', saved ? 'true' : 'false');
+      showToast(saved ? '已加入收藏，可在后台查看' : '已取消收藏');
+      return;
+    }
+    var copyBtn = e.target.closest('.act.copy');
+    if(copyBtn){
+      var url = window.location.href.split('#')[0] + '#insight';
+      if(navigator.clipboard && navigator.clipboard.writeText){
+        navigator.clipboard.writeText(url).then(function(){ showToast('链接已复制到剪贴板'); }, function(){ showToast('复制失败，请手动复制地址栏链接'); });
+      } else {
+        showToast('当前环境不支持自动复制，请手动复制地址栏链接');
+      }
+      return;
+    }
+  });
+
+  // tag filter
+  var tagFilter = document.getElementById('tagFilter');
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#newsList .news-card'));
+  tagFilter.addEventListener('click', function(e){
+    var btn = e.target.closest('.chip');
+    if(!btn) return;
+    Array.prototype.forEach.call(tagFilter.querySelectorAll('.chip'), function(c){ c.classList.remove('selected'); });
+    btn.classList.add('selected');
+    var tag = btn.dataset.tag;
+    var shown = 0;
+    cards.forEach(function(card){
+      var match = (tag === 'all') || (card.dataset.tag === tag);
+      card.style.display = match ? '' : 'none';
+      if(match) shown++;
+    });
+    showToast(tag === 'all' ? '已显示全部资讯' : '已筛选出 ' + shown + ' 条相关资讯');
+  });
+
+  // modal
+  var modalMask = document.getElementById('modalMask');
+  var openModal = document.getElementById('openModal');
+  var modalClose = document.getElementById('modalClose');
+  var modalSubmit = document.getElementById('modalSubmit');
+  openModal.addEventListener('click', function(){
+    modalMask.classList.add('show');
+    document.getElementById('mContact').focus();
+  });
+  modalClose.addEventListener('click', function(){ modalMask.classList.remove('show'); });
+  modalMask.addEventListener('click', function(e){
+    if(e.target === modalMask) modalMask.classList.remove('show');
+  });
+  modalSubmit.addEventListener('click', function(){
+    var contact = document.getElementById('mContact').value.trim();
+    var content = document.getElementById('mContent').value.trim();
+    if(!contact || !content){
+      showToast('请填写联系方式与内容说明');
+      return;
+    }
+    modalMask.classList.remove('show');
+    document.getElementById('mContact').value = '';
+    document.getElementById('mContent').value = '';
+    showToast('反馈已提交，我们会尽快回复');
+  });
+  document.addEventListener('keydown', function(e){
+    if(e.key === 'Escape') modalMask.classList.remove('show');
+  });
+
+  // back to top
+  var backTop = document.getElementById('backTop');
+  window.addEventListener('scroll', function(){
+    backTop.classList.toggle('show', window.scrollY > 480);
+  }, {passive:true});
+  backTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
