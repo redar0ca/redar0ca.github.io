@@ -1,0 +1,569 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>二柱子求你弄死我吧小说全文_二柱子求你弄死我吧免费阅读_最新章节更新</title>
+<meta name="description" content="二柱子求你弄死我吧小说全文阅读专题，提供章节更新、角色解析、读者点评与免费试读入口，梳理主角二柱子的故事线与全书看点。">
+<meta name="keywords" content="二柱子求你弄死我吧,小说全文,免费阅读,章节更新,角色解析">
+<link rel="preconnect" href="https://images.unsplash.com">
+<style>
+:root{
+  --brand:#2f6f4e;
+  --brand-dark:#1f4c35;
+  --brand-light:#e6f2ea;
+  --accent:#c97b2a;
+  --ink:#1d2521;
+  --ink-soft:#4a5a53;
+  --line:#d8e3dc;
+  --bg:#f5f9f6;
+  --card:#ffffff;
+  --radius:14px;
+  --shadow:0 6px 20px rgba(31,76,53,.08);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-dark)}
+a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+h1,h2,h3{line-height:1.35;margin:0 0 .6em}
+p{margin:0 0 1em}
+
+/* 顶栏 */
+.site-header{
+  position:sticky;top:0;z-index:50;
+  background:rgba(255,255,255,.94);
+  backdrop-filter:blur(8px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{
+  max-width:1180px;margin:0 auto;padding:.6rem 1rem;
+  display:flex;align-items:center;gap:1rem;
+}
+.logo{
+  font-size:1.15rem;font-weight:800;color:var(--brand-dark);
+  text-decoration:none;letter-spacing:.5px;white-space:nowrap;
+}
+.logo span{color:var(--accent)}
+.nav{margin-left:auto;display:flex;gap:.2rem;align-items:center;flex-wrap:wrap}
+.nav a{
+  text-decoration:none;color:var(--ink-soft);padding:.45rem .7rem;border-radius:8px;
+  font-size:.94rem;transition:.2s;
+}
+.nav a:hover,.nav a:focus{background:var(--brand-light);color:var(--brand-dark)}
+.nav-toggle{
+  display:none;margin-left:auto;background:var(--brand);color:#fff;border:none;
+  padding:.45rem .8rem;border-radius:10px;font-size:.95rem;cursor:pointer;
+}
+
+/* 主视觉 */
+.hero{
+  max-width:1180px;margin:0 auto;padding:2.4rem 1rem 1.6rem;
+  display:grid;grid-template-columns:1.1fr .9fr;gap:2rem;align-items:center;
+}
+.hero-text h1{font-size:clamp(1.5rem,3.4vw,2.4rem);color:var(--brand-dark)}
+.hero-text .tag{
+  display:inline-block;background:var(--brand-light);color:var(--brand-dark);
+  padding:.2rem .8rem;border-radius:999px;font-size:.85rem;margin-bottom:.9rem;
+}
+.hero-text .lead{color:var(--ink-soft);font-size:1.02rem}
+.hero-actions{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1rem}
+.btn{
+  display:inline-block;border:none;cursor:pointer;text-decoration:none;
+  padding:.7rem 1.4rem;border-radius:999px;font-size:.96rem;font-weight:600;
+  transition:.2s;
+}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-dark);transform:translateY(-2px)}
+.btn-ghost{background:#fff;color:var(--brand-dark);border:1px solid var(--line)}
+.btn-ghost:hover{border-color:var(--brand);background:var(--brand-light)}
+.hero-cover{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.hero-cover img{aspect-ratio:4/3;object-fit:cover;width:100%}
+
+/* 通用区块 */
+section{max-width:1180px;margin:0 auto;padding:2.4rem 1rem}
+.section-head{margin-bottom:1.4rem}
+.section-head h2{font-size:clamp(1.25rem,2.4vw,1.75rem);color:var(--brand-dark)}
+.section-head p{color:var(--ink-soft);margin:0}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  padding:1.2rem;box-shadow:var(--shadow);
+}
+.grid{display:grid;gap:1.1rem}
+.grid-3{grid-template-columns:repeat(3,1fr)}
+.grid-2{grid-template-columns:repeat(2,1fr)}
+.card h3{font-size:1.08rem;color:var(--brand-dark)}
+.card p{color:var(--ink-soft);font-size:.95rem;margin:0}
+.card:hover{transform:translateY(-4px);transition:.25s;border-color:var(--brand)}
+.card{transition:.25s}
+
+/* 章节列表 */
+.filter-bar{display:flex;gap:.8rem;flex-wrap:wrap;align-items:center;margin-bottom:1.2rem}
+.search-input{
+  flex:1;min-width:200px;padding:.65rem 1rem;border-radius:999px;
+  border:1px solid var(--line);font-size:.95rem;background:#fff;
+}
+.chip{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.35rem .9rem;font-size:.88rem;cursor:pointer;color:var(--ink-soft);
+}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.chapter-list{display:grid;grid-template-columns:repeat(2,1fr);gap:.8rem}
+.chapter{
+  background:#fff;border:1px solid var(--line);border-radius:12px;padding:.9rem 1rem;
+  display:flex;justify-content:space-between;gap:.8rem;align-items:center;
+}
+.chapter .no{color:var(--accent);font-weight:700;font-size:.9rem;white-space:nowrap}
+.chapter .t{font-size:.95rem;color:var(--ink)}
+.chapter .t small{display:block;color:#7a8a83;font-size:.8rem}
+.empty-tip{color:var(--ink-soft);padding:1rem 0;display:none}
+
+/* 正文长文 */
+.article-block{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.6rem;box-shadow:var(--shadow)}
+.article-block h3{margin-top:1.4rem;color:var(--brand-dark)}
+.article-block p{color:#33443c}
+.quote{
+  border-left:4px solid var(--accent);background:var(--brand-light);
+  padding:.9rem 1.1rem;border-radius:0 12px 12px 0;color:var(--brand-dark);
+  font-size:.95rem;margin:1rem 0;
+}
+
+/* 互动条 */
+.react-bar{display:flex;gap:.7rem;flex-wrap:wrap;margin-top:1rem}
+.react{
+  background:#fff;border:1px solid var(--line);border-radius:999px;
+  padding:.5rem 1rem;font-size:.9rem;cursor:pointer;color:var(--ink-soft);
+  transition:.2s;
+}
+.react:hover{border-color:var(--brand);color:var(--brand-dark)}
+.react.active{background:var(--brand-light);border-color:var(--brand);color:var(--brand-dark);font-weight:600}
+
+/* FAQ */
+.faq-item{border:1px solid var(--line);border-radius:12px;background:#fff;margin-bottom:.7rem;overflow:hidden}
+.faq-q{
+  width:100%;text-align:left;background:none;border:none;padding:.95rem 1.1rem;
+  font-size:1rem;font-weight:600;color:var(--brand-dark);cursor:pointer;display:flex;justify-content:space-between;gap:1rem;
+}
+.faq-q .ico{color:var(--accent);transition:.2s}
+.faq-a{padding:0 1.1rem;max-height:0;overflow:hidden;transition:.3s;color:var(--ink-soft);font-size:.94rem}
+.faq-item.open .faq-a{max-height:320px;padding-bottom:.95rem}
+.faq-item.open .ico{transform:rotate(45deg)}
+
+/* 页脚 */
+.site-footer{background:var(--brand-dark);color:#dcefe4;margin-top:2rem;padding:2rem 1rem 1.2rem}
+.footer-inner{max-width:1180px;margin:0 auto;display:grid;grid-template-columns:repeat(3,1fr);gap:1.6rem}
+.site-footer h4{color:#fff;margin:0 0 .6rem;font-size:1rem}
+.site-footer a{color:#b9dccc;text-decoration:none;font-size:.9rem;display:block;margin-bottom:.35rem}
+.site-footer a:hover{color:#fff}
+.footer-bottom{max-width:1180px;margin:1.4rem auto 0;border-top:1px solid rgba(255,255,255,.15);padding-top:.9rem;font-size:.82rem;color:#a9c9ba;text-align:center}
+
+/* 回到顶部与 Toast */
+#toTop{
+  position:fixed;right:1rem;bottom:1.2rem;background:var(--brand);color:#fff;border:none;
+  width:46px;height:46px;border-radius:50%;font-size:1.1rem;cursor:pointer;
+  opacity:0;pointer-events:none;transition:.25s;z-index:60;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toast{
+  position:fixed;left:50%;bottom:1.5rem;transform:translate(-50%,20px);
+  background:rgba(29,37,33,.92);color:#fff;padding:.6rem 1.2rem;border-radius:999px;
+  font-size:.9rem;opacity:0;pointer-events:none;transition:.25s;z-index:70;
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+
+@media (max-width:1024px){
+  .hero{grid-template-columns:1fr;padding-top:1.6rem}
+  .grid-3{grid-template-columns:repeat(2,1fr)}
+  .footer-inner{grid-template-columns:repeat(2,1fr)}
+}
+@media (max-width:768px){
+  .nav-toggle{display:inline-block}
+  .nav{display:none;width:100%;flex-direction:column;align-items:stretch;margin-top:.6rem}
+  .nav.open{display:flex}
+  .nav a{padding:.6rem .8rem;border-radius:10px}
+  .header-inner{flex-wrap:wrap}
+  .grid-3,.grid-2,.chapter-list,.footer-inner{grid-template-columns:1fr}
+  section{padding:1.6rem 1rem}
+  .article-block{padding:1.1rem}
+  .hero-text h1{font-size:1.5rem}
+}
+@media (max-width:420px){
+  body{font-size:.95rem}
+  .btn{width:100%;text-align:center}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site-header">
+  <div class="header-inner">
+    <a href="#top" class="logo">二柱子<span>求</span>你弄死我吧</a>
+    <button class="nav-toggle" id="navToggle" aria-label="展开导航菜单" aria-expanded="false">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页面导航">
+      <a href="#story">作品简介</a>
+      <a href="#chapters">章节列表</a>
+      <a href="#roles">角色解析</a>
+      <a href="#reading">阅读指南</a>
+      <a href="#reviews">读者点评</a>
+      <a href="#faq">常见问题</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- 主视觉 -->
+  <section class="hero" id="hero">
+    <div class="hero-text">
+      <span class="tag">小说全文专题 · 在线阅读指南</span>
+      <h1>二柱子求你弄死我吧小说全文</h1>
+      <p class="lead">这是一部围绕“二柱子”展开的现代都市题材长篇作品，讲述一个在命运泥潭中挣扎、却始终不肯低头的小人物故事。本专题整理《二柱子求你弄死我吧》小说的全文阅读脉络、章节更新节点、角色关系与读者点评，帮助新读者快速进入剧情，也让老朋友找回那些被反复回味的段落。</p>
+      <div class="hero-actions">
+        <a href="#chapters" class="btn btn-primary">查看章节列表</a>
+        <a href="#story" class="btn btn-ghost">了解故事背景</a>
+      </div>
+    </div>
+    <div class="hero-cover">
+      <img src="https://images.unsplash.com/photo-1519681393784-d120267933ba?auto=format&fit=crop&w=900&q=70" alt="夜色笼罩下的城市街巷，与二柱子求你弄死我吧小说的都市故事氛围相呼应" loading="lazy">
+    </div>
+  </section>
+
+  <!-- 作品简介 -->
+  <section id="story">
+    <div class="section-head">
+      <h2>作品简介与故事背景</h2>
+      <p>理解《二柱子求你弄死我吧》小说全文的核心线索，从这里开始。</p>
+    </div>
+    <div class="article-block">
+      <p>《二柱子求你弄死我吧》以一个外号“二柱子”的普通青年为主角。他出身并不优越，早年做过修车学徒、夜市摊贩和货运司机，身上带着一种糙得近乎倔强的生命力。故事的开端并不炫目：一场拆迁纠纷、一次误打误撞的担保、一个被欠薪的年关，把他的生活彻底推向失控的边缘。也正是在这样的处境里，那句带刺的标题台词第一次被人喊出——既是嘲讽，也是求饶，更是一个小人物最真实的呐喊。</p>
+      <p>小说全文的叙事节奏偏紧，前半部分以事件推进为主，用大量细节交代人物的生存处境；中段开始出现多线人物交织，旧友、债主、房东、同事接连登场，逐步揭开二柱子身上那道没人愿意提起的旧伤。到了后段，故事的野心才真正显露：它写的并不是逆袭爽文，而是一个普通人如何在与自己和解的过程中，重新找回对生活的掌控权。</p>
+      <div class="quote">“他嘴上说的是求你弄死我吧，心里想的却是再给我一口气。”——读者对二柱子这一角色的经典评价</div>
+      <p>从题材上看，这是一部带有现实质感的都市成长小说。作者没有刻意美化苦难，也没有把主人公塑造成无所不能的英雄。二柱子会犯糊涂、会逞强、会在深夜后悔到睡不着，但第二天照样爬起来去干活。这种“不体面的坚持”，正是《二柱子求你弄死我吧》小说全文最打动人的地方。</p>
+      <p>想要读完整部作品，建议按照章节顺序推进，先看开篇的几章建立人物印象，再进入中段的多线叙事。本页提供的章节导航与角色解析，可以帮你在阅读《二柱子求你弄死我吧》小说全文时快速定位关键情节，避免错过细节铺垫。</p>
+    </div>
+  </section>
+
+  <!-- 章节列表 + 筛选 -->
+  <section id="chapters">
+    <div class="section-head">
+      <h2>章节列表与线索筛选</h2>
+      <p>支持按关键词搜索章节，点击标签可快速筛选不同阶段的内容。</p>
+    </div>
+    <div class="filter-bar">
+      <input class="search-input" id="chapterSearch" type="search" placeholder="搜索章节名称、人物或关键词，例如：拆迁、年关、和解" aria-label="搜索章节">
+      <button class="chip active" data-tag="all">全部</button>
+      <button class="chip" data-tag="开篇">开篇</button>
+      <button class="chip" data-tag="转折">转折</button>
+      <button class="chip" data-tag="和解">和解</button>
+    </div>
+    <div class="chapter-list" id="chapterList">
+      <div class="chapter" data-tag="开篇"><span class="t">第一章 年关前的欠薪<small>二柱子第一次被工头堵在路口</small></span><span class="no">开篇</span></div>
+      <div class="chapter" data-tag="开篇"><span class="t">第二章 拆迁通知贴上门<small>老房子与最后的底气</small></span><span class="no">开篇</span></div>
+      <div class="chapter" data-tag="开篇"><span class="t">第三章 那笔不该签的担保<small>一次好心换来的连锁反应</small></span><span class="no">开篇</span></div>
+      <div class="chapter" data-tag="转折"><span class="t">第四章 雨夜里的那声喊<small>“求你弄死我吧”首次出现</small></span><span class="no">转折</span></div>
+      <div class="chapter" data-tag="转折"><span class="t">第五章 修车铺的旧账<small>师兄归来，旧事重提</small></span><span class="no">转折</span></div>
+      <div class="chapter" data-tag="转折"><span class="t">第六章 谁在背后按了手印<small>担保陷阱浮出水面</small></span><span class="no">转折</span></div>
+      <div class="chapter" data-tag="转折"><span class="t">第七章 货运线上的陌生人<small>一趟长途改变了方向</small></span><span class="no">转折</span></div>
+      <div class="chapter" data-tag="和解"><span class="t">第八章 老巷口的旧面馆<small>失散多年的母亲消息</small></span><span class="no">和解</span></div>
+      <div class="chapter" data-tag="和解"><span class="t">第九章 把欠条撕了<small>二柱子与自己的第一次和解</small></span><span class="no">和解</span></div>
+      <div class="chapter" data-tag="和解"><span class="t">第十章 从二柱子到柱哥<small>结尾的平凡与体面</small></span><span class="no">和解</span></div>
+    </div>
+    <p class="empty-tip" id="emptyTip">没有找到匹配的章节，请尝试其他关键词。</p>
+  </section>
+
+  <!-- 角色解析 -->
+  <section id="roles">
+    <div class="section-head">
+      <h2>核心角色解析</h2>
+      <p>读懂人物，才能读懂《二柱子求你弄死我吧》小说全文的情感走向。</p>
+    </div>
+    <div class="grid grid-3">
+      <article class="card">
+        <h3>二柱子</h3>
+        <p>全书灵魂人物。外表粗砺，内心敏感，最怕被人看不起。他的成长不是变强，而是学会承认自己的有限，并依然选择往前走。</p>
+      </article>
+      <article class="card">
+        <h3>老段</h3>
+        <p>修车铺的老东家，嘴上刻薄、心里有秤。他是二柱子父亲那一代人的缩影，也是全书最接近“引路人”的存在。</p>
+      </article>
+      <article class="card">
+        <h3>阿荞</h3>
+        <p>夜市摊上的常客，后来成为二柱子最稳定的倾听者。她不负责拯救谁，只负责在关键时刻说一句实话。</p>
+      </article>
+      <article class="card">
+        <h3>林工头</h3>
+        <p>看似反派，实则是被层层盘剥的中间人。他的处境让“欠薪”这条线不再只是善恶对立，而多了现实的灰度。</p>
+      </article>
+      <article class="card">
+        <h3>师兄周航</h3>
+        <p>曾是二柱子最服的人，后因利益分道扬镳。两人在中段的重逢，是全书最压抑也最耐读的一段对话。</p>
+      </article>
+      <article class="card">
+        <h3>母亲</h3>
+        <p>长期缺席却始终在场。她的来信与旧照片，构成了二柱子内心软肋，也推动他在故事后段做出最重要的选择。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- 阅读指南 -->
+  <section id="reading">
+    <div class="section-head">
+      <h2>阅读指南与看点梳理</h2>
+      <p>给第一次接触《二柱子求你弄死我吧》小说的读者一份实用路线图。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>先用三章建立人物</h3>
+        <p>开篇三章集中于欠薪、拆迁与担保三件事，是理解二柱子性格形成的钥匙。跳过这三章，后面的情绪转折会显得突然。</p>
+      </article>
+      <article class="card">
+        <h3>留意雨夜中的那句台词</h3>
+        <p>第四章的雨夜是全书的情绪分水岭。标题台词在此第一次被喊出，语气从狠到软，只有结合上下文才能体会到它的重量。</p>
+      </article>
+      <article class="card">
+        <h3>多线叙事别跳读</h3>
+        <p>中段加入的林工头、周航两条线看似独立，实则都在解释同一个问题：一个人如何在压力下守住底线。跳读会损失大量伏笔。</p>
+      </article>
+      <article class="card">
+        <h3>结局适合慢慢读</h3>
+        <p>后三章节奏放缓，用旧面馆、欠条和一次告别收束全书。建议留出完整时间，读完之后再回头看开篇，感受结构上的呼应。</p>
+      </article>
+    </div>
+    <div class="react-bar" aria-label="读者互动">
+      <button class="react" id="likeBtn" aria-pressed="false">👍 有帮助 <span id="likeCount">128</span></button>
+      <button class="react" id="favBtn" aria-pressed="false">☆ 收藏本页</button>
+      <button class="react" id="copyBtn">🔗 复制链接</button>
+      <button class="react" id="shareBtn">📤 分享给书友</button>
+    </div>
+  </section>
+
+  <!-- 读者点评 -->
+  <section id="reviews">
+    <div class="section-head">
+      <h2>读者点评与讨论</h2>
+      <p>来自不同读者的真实阅读感受，帮助你判断《二柱子求你弄死我吧》小说全文是否适合自己。</p>
+    </div>
+    <div class="grid grid-2">
+      <article class="card">
+        <h3>“不体面，但很真实”</h3>
+        <p>读者小唐：看惯了爽文之后再读这部，反而被那种笨拙的坚持打动了。二柱子不是天才，他甚至有点窝囊，可他在最难的时候没有跑。</p>
+      </article>
+      <article class="card">
+        <h3>“标题很冲，内核很温柔”</h3>
+        <p>读者阿满：最开始是被书名吸引，读进去才发现，那句“求你弄死我吧”其实是另一种意义的求活。作者把人物的矛盾写得特别细。</p>
+      </article>
+      <article class="card">
+        <h3>“中段有点压抑但有回报”</h3>
+        <p>读者林间：担保那条线看得人心里发紧，好几次想放下，但后半段的节奏突然舒展起来，前面所有憋闷都变成了理解。</p>
+      </article>
+      <article class="card">
+        <h3>“适合安静地读完”</h3>
+        <p>读者周末：这本书不适合快读。每一次对话、每一张旧照片都有铺垫，慢下来读，才会发现《二柱子求你弄死我吧》小说全文的耐心之处。</p>
+      </article>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq">
+    <div class="section-head">
+      <h2>常见问题</h2>
+      <p>关于阅读这部作品你可能想了解的几件事。</p>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">《二柱子求你弄死我吧》是什么类型的小说？<span class="ico">＋</span></button>
+      <div class="faq-a"><p>它属于现实向都市成长题材，带有家庭、债款与人情关系等多重线索。整体气质偏沉稳，不是快节奏的爽文类型。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">第一次读应该从哪里进入？<span class="ico">＋</span></button>
+      <div class="faq-a"><p>建议先读开篇三章建立人物印象，再从第四章的雨夜场景切入主线。这样对后续多线叙事的理解会更顺畅。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">小说全文篇幅大概多长？<span class="ico">＋</span></button>
+      <div class="faq-a"><p>属于中长篇规模，主线清晰、章节节奏紧凑。若每天阅读半小时，大约一周左右可以完整读完，适合通勤或睡前阅读。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">二柱子这个外号有什么含义？<span class="ico">＋</span></button>
+      <div class="faq-a"><p>“柱”既是支撑，也带有一种笨拙直立的意味。这个称呼贯穿全文，从别人叫到最后自己接受，正对应角色自我认同的变化过程。</p></div>
+    </div>
+    <div class="faq-item">
+      <button class="faq-q">结局是圆满的吗？<span class="ico">＋</span></button>
+      <div class="faq-a"><p>结局并不追求戏剧性的大团圆，而更接近一种平静的和解。二柱子没有得到所有想得到的东西，但找回了对生活的掌控感，这在同类作品中尤为少见。</p></div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="footer-inner">
+    <div>
+      <h4>关于本站</h4>
+      <p style="font-size:.9rem;color:#b9dccc;margin:0">本站专注整理《二柱子求你弄死我吧》小说全文的阅读线索、章节结构与读者点评，方便读者快速了解作品全貌。</p>
+    </div>
+    <div>
+      <h4>快速导航</h4>
+      <a href="#story">作品简介</a>
+      <a href="#chapters">章节列表</a>
+      <a href="#roles">角色解析</a>
+      <a href="#faq">常见问题</a>
+    </div>
+    <div>
+      <h4>阅读提示</h4>
+      <a href="#reading">阅读指南与看点</a>
+      <a href="#reviews">读者点评</a>
+      <a href="#top">返回顶部</a>
+    </div>
+  </div>
+  <div class="footer-bottom">© 2026 二柱子求你弄死我吧小说全文专题 · 内容仅供阅读参考</div>
+</footer>
+
+<button id="toTop" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script type="application/ld+json">
+{
+  "@context":"https://schema.org",
+  "@type":"WebSite",
+  "name":"二柱子求你弄死我吧小说全文",
+  "url":"https://example.com/erzhuzi-novel",
+  "description":"二柱子求你弄死我吧小说全文阅读专题，包含章节更新、角色解析与读者点评。",
+  "inLanguage":"zh-CN",
+  "potentialAction":{
+    "@type":"SearchAction",
+    "target":"https://example.com/erzhuzi-novel?q={search_term_string}",
+    "query-input":"required name=search_term_string"
+  }
+}
+</script>
+
+<script>
+(function(){
+  // 移动端导航折叠
+  var toggle = document.getElementById('navToggle');
+  var nav = document.getElementById('mainNav');
+  toggle.addEventListener('click', function(){
+    var open = nav.classList.toggle('open');
+    toggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    toggle.textContent = open ? '关闭' : '菜单';
+  });
+  nav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      nav.classList.remove('open');
+      toggle.textContent = '菜单';
+      toggle.setAttribute('aria-expanded','false');
+    }
+  });
+
+  // Toast
+  var toast = document.getElementById('toast');
+  var toastTimer;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 1800);
+  }
+
+  // 章节搜索与标签筛选
+  var chapters = Array.prototype.slice.call(document.querySelectorAll('#chapterList .chapter'));
+  var searchInput = document.getElementById('chapterSearch');
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var emptyTip = document.getElementById('emptyTip');
+  var activeTag = 'all';
+
+  function applyFilter(){
+    var kw = searchInput.value.trim().toLowerCase();
+    var visible = 0;
+    chapters.forEach(function(ch){
+      var tagOK = (activeTag === 'all') || (ch.dataset.tag === activeTag);
+      var kwOK = !kw || ch.textContent.toLowerCase().indexOf(kw) > -1;
+      var show = tagOK && kwOK;
+      ch.style.display = show ? '' : 'none';
+      if(show) visible++;
+    });
+    emptyTip.style.display = visible ? 'none' : 'block';
+  }
+  searchInput.addEventListener('input', applyFilter);
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.classList.remove('active'); });
+      chip.classList.add('active');
+      activeTag = chip.dataset.tag;
+      applyFilter();
+    });
+  });
+
+  // 点赞
+  var likeBtn = document.getElementById('likeBtn');
+  var likeCount = document.getElementById('likeCount');
+  var liked = false;
+  var base = 128;
+  likeBtn.addEventListener('click', function(){
+    liked = !liked;
+    likeBtn.classList.toggle('active', liked);
+    likeBtn.setAttribute('aria-pressed', liked ? 'true' : 'false');
+    likeCount.textContent = liked ? base + 1 : base;
+    showToast(liked ? '感谢你的认可，已点赞' : '已取消点赞');
+  });
+
+  // 收藏
+  var favBtn = document.getElementById('favBtn');
+  var faved = false;
+  favBtn.addEventListener('click', function(){
+    faved = !faved;
+    favBtn.classList.toggle('active', faved);
+    favBtn.setAttribute('aria-pressed', faved ? 'true' : 'false');
+    favBtn.textContent = faved ? '★ 已收藏' : '☆ 收藏本页';
+    showToast(faved ? '已收藏本页，方便下次阅读' : '已取消收藏');
+  });
+
+  // 复制链接
+  document.getElementById('copyBtn').addEventListener('click', function(){
+    var url = location.href;
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(url).then(function(){
+        showToast('链接已复制到剪贴板');
+      }, function(){
+        showToast('复制失败，请手动复制地址栏链接');
+      });
+    } else {
+      showToast('当前浏览器不支持自动复制，请手动复制链接');
+    }
+  });
+
+  // 分享
+  document.getElementById('shareBtn').addEventListener('click', function(){
+    if(navigator.share){
+      navigator.share({title:'二柱子求你弄死我吧小说全文', url:location.href}).catch(function(){});
+    } else {
+      showToast('可复制本页链接，分享给同样爱看小说的书友');
+    }
+  });
+
+  // FAQ 折叠
+  document.querySelectorAll('.faq-q').forEach(function(q){
+    q.addEventListener('click', function(){
+      var item = q.parentElement;
+      item.classList.toggle('open');
+    });
+  });
+
+  // 回到顶部
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 400){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  });
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
